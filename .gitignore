@@ -25,5 +25,6 @@ data/real/
 .claude/
 .vscode/
 .idea/
+.firebase/
 .DS_Store
 Thumbs.db
